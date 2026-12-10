@@ -102,16 +102,22 @@ Experiência profissional com APIs e funcionalidades para contratos, comissões,
 
 </div>
 
-## GitHub em números
+## 🐍 Minha cobrinha de contribuições
 
 <div align="center">
-
-<img height="165" src="https://github-readme-stats.vercel.app/api?username=Paulo-Dev1&show_icons=true&hide_border=true&bg_color=0d1117&title_color=38bdf8&icon_color=2dd4bf&text_color=cbd5e1&rank_icon=github" alt="Estatísticas do GitHub de Paulo Miguel" />
-<img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Paulo-Dev1&layout=compact&hide_border=true&bg_color=0d1117&title_color=38bdf8&text_color=cbd5e1" alt="Linguagens mais usadas nos repositórios de Paulo Miguel" />
-
-<img width="96%" src="https://github-readme-activity-graph.vercel.app/graph?username=Paulo-Dev1&bg_color=0d1117&color=cbd5e1&line=2dd4bf&point=38bdf8&area=true&hide_border=true" alt="Gráfico de atividade no GitHub" />
-
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Paulo-Dev1/Paulo-Dev1/output/github-contribution-grid-snake-dark.svg" />
+    <img alt="Animação de uma cobrinha percorrendo minhas contribuições no GitHub" src="https://raw.githubusercontent.com/Paulo-Dev1/Paulo-Dev1/output/github-contribution-grid-snake.svg" width="100%" />
+  </picture>
 </div>
+
+## Explore meu GitHub
+
+| 👨‍💻 Projetos | 📈 Atividade | 🧰 Tecnologias |
+|:---:|:---:|:---:|
+| [Veja meus repositórios](https://github.com/Paulo-Dev1?tab=repositories) | [Acompanhe meu perfil](https://github.com/Paulo-Dev1) | [Confira meus projetos e código](https://github.com/Paulo-Dev1?tab=repositories) |
+
+O GitHub exibe meu gráfico de contribuições nativo diretamente no perfil.
 
 ---
 
